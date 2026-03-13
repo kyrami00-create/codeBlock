@@ -1,0 +1,67 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codeblock</title>
+    <link rel="stylesheet" href="static/styles/style.css">
+</head>
+<body>
+    <header>
+        Codeblock
+    </header>
+
+    <nav>
+        <div class="nav-button">
+            <button class="run-btn">RUN</button>
+            <button class="stop-btn">STOP</button>
+        </div>
+    </nav>
+
+    <div class="content-wrapper">
+        <aside>
+            <div class="blocks-container">
+                <div class="section-title">ПЕРЕМЕННЫЕ</div>
+                <div class="palette-block" draggable="true">
+                    Объявить переменную
+                </div>
+                <div class="palette-block" draggable="true">
+                    Задать переменную
+                </div>
+
+                <div class="section-title">АРИФМЕТИКА</div>
+                <div class="palette-block" draggable="true">
+                    Вычислить выражение
+                </div>
+
+                <div class="section-title">IF-ELSE</div>
+                <div class="palette-block" draggable="true">
+                    IF
+                </div>
+                <div class="palette-block" draggable="true">
+                    ELSE
+                </div>
+            </div>
+        </aside>
+
+        <main>
+            Рабочая область
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-tabs">
+            <button class="tab-btn active" data-tab="output">Вывод</button>
+            <button class="tab-btn" data-tab="errors">Ошибки</button>
+        </div>
+        <div class="footer-content" id="output-content"></div>
+        <div class="footer-content" id="errors-content" style="display: none;"></div>
+    </footer>
+    <script src="scripts/1-variables.js"></script>
+    <script src="scripts/2-blocks.js"></script>
+    <script src="scripts/3-dragdrop.js"></script>
+    <script src="scripts/4-run.js"></script>
+    <script src="scripts/5-stop.js"></script>
+    <script src="scripts/0-main.js"></script> 
+</body>
+</html>
